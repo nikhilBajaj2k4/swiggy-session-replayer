@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Sensitive local data
+data/
+swiggy_order_all_response.json
+swiggy_order_all_response_headers.txt
+*.har
+*.curl
+*.cookies
