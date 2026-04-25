@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Content-Length: 93530
+Connection: keep-alive
+Date: Sat, 25 Apr 2026 22:06:56 GMT
+x-data-origin: dweb_backend/portal-dweb-rock-3
+x-frame-options: Sameorigin
+set-cookie: _guest_tid=; Domain=www.swiggy.com; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; HttpOnly; Secure
+set-cookie: _is_logged_in=1; Domain=www.swiggy.com; Path=/; Secure
+set-cookie: _device_id=186c51c7-f9e0-f06a-af69-3314ce598ac8; Max-Age=31536000; Domain=www.swiggy.com; Path=/; Expires=Sun, 25 Apr 2027 22:06:56 GMT; HttpOnly; Secure
+etag: W/"16d5a-/0sw4g2rjxRczmiTC4Gl0RvsSmo"
+x-envoy-upstream-service-time: 88
+X-Cache: Miss from cloudfront
+Via: 1.1 40943d4d1475334db938bd433ef5da70.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DEL54-P6
+X-Amz-Cf-Id: dh89juAdovz8dEUNM1FqpnQizrGlM7_bzyhTrAPSAq67XQhPvKKhIA==
+X-XSS-Protection: 1; mode=block
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+
